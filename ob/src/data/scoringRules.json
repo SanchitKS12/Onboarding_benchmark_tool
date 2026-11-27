@@ -1,0 +1,6 @@
+{ "dimensions": [
+  { "id": "speed", "label": "Time to value", "tip": "Cut the screens before first value: let people browse or try the core action before asking for an account." },
+  { "id": "trust", "label": "Trust", "tip": "Explain why each permission or document is needed, at the moment it is requested." },
+  { "id": "clarity", "label": "Clarity", "tip": "Open with one sentence on what the app does, and show what happens after each step." },
+  { "id": "effort", "label": "Ease of setup", "tip": "Remove optional fields from sign-up and let people skip personalization or payment until they need it." }
+] }
