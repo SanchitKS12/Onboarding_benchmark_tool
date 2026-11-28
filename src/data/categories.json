@@ -1,0 +1,5 @@
+[
+  { "id": "food", "label": "Food delivery", "blurb": "Location, payment and the first order." },
+  { "id": "fintech", "label": "Fintech and banking", "blurb": "Sign-up, identity checks and trust." },
+  { "id": "social", "label": "Social media", "blurb": "Permissions, follows and the first feed." }
+]
